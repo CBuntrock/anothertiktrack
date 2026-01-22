@@ -1,0 +1,33 @@
+## .NET / C#
+bin/
+obj/
+*.user
+*.userosscache
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+
+## NuGet
+*.nupkg
+.nuget/
+packages/
+
+## IDE
+.vs/
+.vscode/
+*.idea/
+*.swp
+*~
+
+## Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+## Output files
+*.json
+*.csv
+!appsettings*.json
